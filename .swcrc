@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/swcrc",
+  "module": {
+    "type": "commonjs"
+  },
+  "jsc": {
+    "baseUrl": ".",
+    "parser": {
+      "syntax": "typescript",
+      "decorators": true,
+      "dynamicImport": true
+    },
+    "transform": {
+      "decoratorMetadata": true
+    },
+    "loose": false,
+    "target": "es2020",
+    "externalHelpers": false,
+    "keepClassNames": false,
+    "paths": {
+      "@shared/*": [
+        "./src/shared/*",
+        "./src/shared/index.ts"
+      ],
+      "@web3/*": ["./src/web3/*"],
+      "@entities/*": [
+        "./src/entities/*",
+        "./src/entities/index.ts"
+      ],
+    }
+  }
+}

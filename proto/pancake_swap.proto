@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+service PancakeSwap {
+  rpc AddLiquidity(AddLiquidityRequest) returns (AddLiquidityResponse);
+}
+
+message AddLiquidityRequest {
+  string token_0 = 1;
+  string token_1 = 2;
+  string amount_0 = 3;
+  string amount_1 = 4;
+}
+
+message AddLiquidityResponse {
+  bytes metadata = 1;
+  string tx_hash = 2;
+}
+

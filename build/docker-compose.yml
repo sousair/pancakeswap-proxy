@@ -1,0 +1,30 @@
+services:
+  # pancakeswap-proxy:
+  #   image: pancakeswap-proxy
+  #   container_name: pancakeswap-proxy
+  #   build:
+  #     context: ../
+  #     dockerfile: ./build/Dockerfile.dev
+  #   ports:
+  #     - 42069:80
+  #   depends_on:
+  #     - db
+  #   volumes:
+  #     - ../:/app
+
+  db:
+    image: mysql:latest
+    container_name: pancakeswap-proxy-db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_USER: pancakeswap_proxy
+      MYSQL_PASSWORD: password
+      MYSQL_DATABASE: pancakeswap_proxy
+    ports:
+      - 3306:3306
+    volumes:
+      - pancakeswap-proxy:/var/lib/mysql
+
+volumes:
+  pancakeswap-proxy:

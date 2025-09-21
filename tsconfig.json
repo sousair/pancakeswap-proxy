@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "esnext",
+    "esModuleInterop": true,
+    "incremental": true,
+    "moduleResolution": "Node",
+    "outDir": "dist",
+    "strict": true,
+    "resolveJsonModule": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": [
+        "./src/shared/*",
+        "./src/shared/index.ts"
+      ],
+      "@web3/*": ["./src/web3/*"],
+      "@entities/*": [
+        "./src/entities/*",
+        "./src/entities/index.ts"
+      ],
+    }
+  }
+}
+
